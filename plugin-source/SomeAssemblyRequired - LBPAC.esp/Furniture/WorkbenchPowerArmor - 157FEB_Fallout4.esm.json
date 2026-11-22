@@ -59,16 +59,6 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "cantUseInArmorMSG",
-            "Object": "1A4AA2:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "ignoreWorkbenchDataKeyword",
-            "Object": "16FF02:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "LinkedWorkbenchContainerKeyword",
             "Object": "1D1BEF:Fallout4.esm"
           },
@@ -82,16 +72,6 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "PlayerRef",
             "Object": "000014:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "powerArmorFurnitureKW",
-            "Object": "03430B:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "powerArmorKW",
-            "Object": "04D8A1:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -140,11 +120,6 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "workbenchAnimKeyword",
-            "Object": "15FA1C:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "WorkbenchKeyword",
             "Object": "102152:Fallout4.esm"
           },
@@ -157,6 +132,31 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "WorkbenchPowerArmorRecallArmorMSG",
             "Object": "187606:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "cantUseInArmorMSG",
+            "Object": "1A4AA2:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ignoreWorkbenchDataKeyword",
+            "Object": "16FF02:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "powerArmorFurnitureKW",
+            "Object": "03430B:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "powerArmorKW",
+            "Object": "04D8A1:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "workbenchAnimKeyword",
+            "Object": "15FA1C:Fallout4.esm"
           }
         ]
       },

@@ -61,12 +61,11 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x6F4DED",
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "Function": "GetGlobalValue",
             "ParameterOneRecord": "046E37:DLCNukaWorld.esm",
-            "ParameterOneNumber": 67399223
+            "ParameterOneNumber": 50622007
           }
         }
       ]
@@ -79,13 +78,12 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x6F4DED",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "Function": "GetGlobalValue",
             "ParameterOneRecord": "046E37:DLCNukaWorld.esm",
-            "ParameterOneNumber": 67399223
+            "ParameterOneNumber": 50622007
           }
         }
       ]

@@ -25,7 +25,6 @@
           "Conditions": [
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x9CFA9B",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",

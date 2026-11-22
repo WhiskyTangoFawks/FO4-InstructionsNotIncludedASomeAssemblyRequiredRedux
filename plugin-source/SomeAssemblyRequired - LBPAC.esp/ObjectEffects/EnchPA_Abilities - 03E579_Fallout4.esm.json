@@ -19,7 +19,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x991800",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -38,7 +37,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x991800",
           "ComparisonValue": 2.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -57,7 +55,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x991800",
           "ComparisonValue": 3.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -76,7 +73,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x991800",
           "ComparisonValue": 4.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -95,7 +91,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x991800",
           "ComparisonValue": 5.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -114,7 +109,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x991800",
           "ComparisonValue": 6.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -133,7 +127,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x991800",
           "ComparisonValue": 7.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -152,7 +145,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x991800",
           "ComparisonValue": 8.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -171,7 +163,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x991800",
           "ComparisonValue": 9.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -190,7 +181,6 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x991800",
           "ComparisonValue": 10.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -210,7 +200,6 @@
         {
           "MutagenObjectType": "ConditionFloat",
           "CompareOperator": "LessThanOrEqualTo",
-          "Unknown1": "0x991800",
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "Function": "GetValue",

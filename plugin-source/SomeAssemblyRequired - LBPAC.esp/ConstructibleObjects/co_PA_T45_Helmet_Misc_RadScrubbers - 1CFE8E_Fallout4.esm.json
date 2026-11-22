@@ -35,14 +35,13 @@
     {
       "MutagenObjectType": "ConditionFloat",
       "CompareOperator": "GreaterThan",
-      "Unknown1": "0x000000",
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
         "RunOnType": "Reference",
         "Reference": "000014:Fallout4.esm",
         "Function": "GetItemCount",
         "ParameterOneRecord": "000809:SomeAssemblyRequired - LBPAC.esp",
-        "ParameterOneNumber": 167774217
+        "ParameterOneNumber": 150997001
       }
     }
   ],

@@ -28,13 +28,12 @@
               "Flags": [
                 "OR"
               ],
-              "Unknown1": "0x9CFA9B",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",
                 "Function": "WornHasKeyword",
                 "ParameterOneRecord": "000011:CoAPowerArmor.esp",
-                "ParameterOneNumber": 117440529
+                "ParameterOneNumber": 67108881
               }
             }
           ]
@@ -44,7 +43,6 @@
           "Conditions": [
             {
               "MutagenObjectType": "ConditionFloat",
-              "Unknown1": "0x9CFA9B",
               "ComparisonValue": 1.0,
               "Data": {
                 "MutagenObjectType": "FunctionConditionData",

@@ -18,14 +18,13 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0xD1F590",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "RunOnType": "Target",
             "Function": "GetValue",
             "ParameterOneRecord": "000117:CoAPowerArmor.esp",
-            "ParameterOneNumber": 117440791
+            "ParameterOneNumber": 67109143
           }
         }
       ]
@@ -38,14 +37,13 @@
       "Conditions": [
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0xD1F590",
           "ComparisonValue": 2.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
             "RunOnType": "Target",
             "Function": "GetValue",
             "ParameterOneRecord": "000117:CoAPowerArmor.esp",
-            "ParameterOneNumber": 117440791
+            "ParameterOneNumber": 67109143
           }
         }
       ]

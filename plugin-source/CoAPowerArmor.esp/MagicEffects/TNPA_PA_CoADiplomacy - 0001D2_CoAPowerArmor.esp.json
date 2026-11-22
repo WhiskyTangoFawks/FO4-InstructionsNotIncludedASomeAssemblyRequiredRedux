@@ -9,13 +9,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "PlayerRef",
-            "Object": "000014:Fallout4.esm"
+            "Name": "ChildrenOfAtomFaction",
+            "Object": "02FB84:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "ChildrenOfAtomFaction",
-            "Object": "02FB84:Fallout4.esm"
+            "Name": "PlayerRef",
+            "Object": "000014:Fallout4.esm"
           }
         ]
       }

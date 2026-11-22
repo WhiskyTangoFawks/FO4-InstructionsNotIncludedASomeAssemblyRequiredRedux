@@ -1,0 +1,50 @@
+{
+  "ModKey": "SomeAssemblyRequired - LBPAC.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "",
+    "Description": "",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCRobot.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCCoast.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCNukaWorld.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "ccBGSFO4044-HellfirePowerArmor.esl",
+        "FileSize": 0
+      },
+      {
+        "Master": "ccBGSFO4115-X02.esl",
+        "FileSize": 0
+      },
+      {
+        "Master": "AOSuperAlloysCohesion.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "RaiderPAChopShop.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "SomeAssemblyRequired.esp",
+        "FileSize": 0
+      }
+    ],
+    "INCC": 0
+  }
+}
